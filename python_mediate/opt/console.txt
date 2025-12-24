@@ -1,0 +1,117 @@
+Đã đọc 1098 dòng dữ liệu.
+ N1_Personal: N=1, Budget=50,000,000
+Bắt đầu tối ưu (N=1, Budget=50,000,000)
+   Gen 10/100 done.
+   Gen 20/100 done.
+   Gen 30/100 done.
+   Gen 40/100 done.
+   Gen 50/100 done.
+   Gen 60/100 done.
+   Gen 70/100 done.
+   Gen 80/100 done.
+   Gen 90/100 done.
+   Gen 100/100 done.
+ Đã xuất CSV: results\pareto_front_N1_Personal.csv
+ Đã xuất biểu đồ tĩnh 3D: results\3d_chart_N1_Personal.png
+ Đã xuất biểu đồ động: 3d_interactive_N1_Personal.html
+ Đã xuất biểu đồ hội tụ: results\convergence_N1_Personal.png
+ Đã xuất phân tích đánh đổi: results\tradeoff_analysis_N1_Personal.png
+
+  TƯƠNG QUAN (N1_Personal):
+   - Giá - Hiệu năng: r = 0.831
+   - Hiệu năng - Năng lượng: r = 0.895
+
+   SO SÁNH ĐA CHIỀU (N=1):
+   1. HIỆU NĂNG: -12.85% (NSGA-II vs Trad)
+   2. GIÁ TIỀN:  +13.39% (Dương là Rẻ hơn)
+   3. ĐIỆN NĂNG: +0.00% (Dương là Tiết kiệm hơn)
+   => NHẬN XÉT: NSGA-II chấp nhận giảm nhẹ Hiệu năng để tối ưu hóa Giá/Điện.
+
+   >>> KẾT QUẢ SƠ BỘ:
+   * Budget: 7,306,740 VNĐ | Perf=0.00
+   * Performance: 43,146,000 VNĐ | Perf=0.39
+   * Balanced: 24,273,000 VNĐ | Perf=0.30
+ N20_SmallTeam: N=20, Budget=1,000,000,000
+Bắt đầu tối ưu (N=20, Budget=1,000,000,000)
+   Gen 10/100 done.
+   Gen 20/100 done.
+   Gen 30/100 done.
+   Gen 40/100 done.
+   Gen 50/100 done.
+   Gen 60/100 done.
+   Gen 70/100 done.
+   Gen 80/100 done.
+   Gen 90/100 done.
+   Gen 100/100 done.
+ Đã xuất CSV: results\pareto_front_N20_SmallTeam.csv
+ Đã xuất biểu đồ tĩnh 3D: results\3d_chart_N20_SmallTeam.png
+ Đã xuất biểu đồ động: 3d_interactive_N20_SmallTeam.html
+ Đã xuất biểu đồ hội tụ: results\convergence_N20_SmallTeam.png
+ Đã xuất phân tích đánh đổi: results\tradeoff_analysis_N20_SmallTeam.png
+
+  TƯƠNG QUAN (N20_SmallTeam):
+   - Giá - Hiệu năng: r = 0.776
+   - Hiệu năng - Năng lượng: r = 0.869
+
+   SO SÁNH ĐA CHIỀU (N=20):
+   1. HIỆU NĂNG: +5.94% (NSGA-II vs Trad)
+   2. GIÁ TIỀN:  +0.92% (Dương là Rẻ hơn)
+   3. ĐIỆN NĂNG: +9.38% (Dương là Tiết kiệm hơn)
+   => NHẬN XÉT: NSGA-II tìm ra cấu hình vượt trội hoặc ngang bằng.
+
+   >>> KẾT QUẢ SƠ BỘ:
+   * Budget: 146,134,800 VNĐ | Perf=0.08
+   * Performance: 987,120,000 VNĐ | Perf=9.58
+   * Balanced: 648,540,000 VNĐ | Perf=7.52
+ PHÂN TÍCH ĐỘ NHẠY NGÂN SÁCH (N=20)
+   Testing Budget: 1.00B...
+Bắt đầu tối ưu (N=20, Budget=1,000,000,000)
+   Gen 10/100 done.
+   Gen 20/100 done.
+   Gen 30/100 done.
+   Gen 40/100 done.
+   Gen 50/100 done.
+   Gen 60/100 done.
+   Gen 70/100 done.
+   Gen 80/100 done.
+   Gen 90/100 done.
+   Gen 100/100 done.
+   Testing Budget: 1.50B...
+Bắt đầu tối ưu (N=20, Budget=1,500,000,000)
+   Gen 10/100 done.
+   Gen 20/100 done.
+   Gen 30/100 done.
+   Gen 40/100 done.
+   Gen 50/100 done.
+   Gen 60/100 done.
+   Gen 70/100 done.
+   Gen 80/100 done.
+   Gen 90/100 done.
+   Gen 100/100 done.
+   Testing Budget: 2.00B...
+Bắt đầu tối ưu (N=20, Budget=2,000,000,000)
+   Gen 10/100 done.
+   Gen 20/100 done.
+   Gen 30/100 done.
+   Gen 40/100 done.
+   Gen 50/100 done.
+   Gen 60/100 done.
+   Gen 70/100 done.
+   Gen 80/100 done.
+   Gen 90/100 done.
+   Gen 100/100 done.
+   Testing Budget: 2.50B...
+Bắt đầu tối ưu (N=20, Budget=2,500,000,000)
+   Gen 10/100 done.
+   Gen 20/100 done.
+   Gen 30/100 done.
+   Gen 40/100 done.
+   Gen 50/100 done.
+   Gen 60/100 done.
+   Gen 70/100 done.
+   Gen 80/100 done.
+   Gen 90/100 done.
+   Gen 100/100 done.
+ Đã xuất biểu đồ độ nhạy: results\budget_sensitivity_N20.png
+
+ DONE! Folder: 'results/'
